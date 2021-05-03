@@ -1,6 +1,6 @@
 回到 [Home](Home)
 ***
-2021-04-22
+2021-05-03
 
 [dancescore][News] 自架伺服器網頁
 
@@ -23,3 +23,12 @@ API（ [https://github.com/audreyt/ethercalc/blob/master/API.md](https://github.
 業淵  
 Phone: 0918503958  
 LINE: luke1987515
+
+***
+2021-04-28
+
+開啟 github 空專案。 
+邀請加入：
+* ( bcy870228@gmail.com )
+* ( t27337732@gmail.com )
+* ( @gmail.com )
