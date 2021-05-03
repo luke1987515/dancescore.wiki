@@ -1,0 +1,23 @@
+2021-04-22
+
+[dancescore][News] 自架伺服器網頁
+
+大家好：
+
+透過 Ethercalc 的使用說明，我自架設了伺服器  
+[http://122.116.206.200:8000/](http://122.116.206.200:8000/)
+
+可以先玩玩看看。  
+
+我這邊會試試 github 上說的   
+API（ [https://github.com/audreyt/ethercalc/blob/master/API.md](https://github.com/audreyt/ethercalc/blob/master/API.md) ） ，  
+能不能做到用指令建立表單的動作。
+
+
+另外專案名稱（dancescore），容易和另一款免費但非開源軟體混淆（ [https://dancescorelive.com/dancescore.php](https://dancescorelive.com/dancescore.php) ）。  
+可以幫我想想新的名子嗎？ 
+
+
+業淵  
+Phone: 0918503958  
+LINE: luke1987515
