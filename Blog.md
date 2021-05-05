@@ -31,4 +31,4 @@ LINE: luke1987515
 邀請加入：
 * ( bcy870228@gmail.com )
 * ( t27337732@gmail.com )
-* ( @gmail.com )
+* ( chen051612@gmail.com )
